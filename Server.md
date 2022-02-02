@@ -1,17 +1,18 @@
 
 ***
 
-Specify the GPU number> :
- If you are assigned a GPU number, you can use: 
+Specify the GPU number:
 
- `export CUDA_VISIBLE_DEVICES=1`
+>  If you are assigned a GPU number, you can use: 
 
- This way, every program running in the current shell will see only that GPU number.
- Or:
+>  `export CUDA_VISIBLE_DEVICES=1`
 
- `export CUDA_VISIBLE_DEVICES=0,1`
+>  This way, every program running in the current shell will see only that GPU number.
+>  Or:
 
- For multiple gpus
+>  `export CUDA_VISIBLE_DEVICES=0,1`
+
+>  For multiple gpus
 
 ***
 
