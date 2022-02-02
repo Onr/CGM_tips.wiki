@@ -2,7 +2,6 @@
 ***
 
 Specify the GPU number> :
-
  If you are assigned a GPU number, you can use: 
 
  `export CUDA_VISIBLE_DEVICES=1`
