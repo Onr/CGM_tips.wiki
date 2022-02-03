@@ -16,6 +16,9 @@
    For multiple gpus
 
 ***
+* To use anaconda add the following line to ".bashrc" file in your /home/user_name directory  
+` export PATH="/opt/anaconda3/bin:$PATH"`
+
 
 
 
