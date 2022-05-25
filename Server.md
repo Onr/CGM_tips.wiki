@@ -1,3 +1,8 @@
+***
+* Init anaconda for anew user:
+
+`/opt/anaconda3/bin/conda init`
+
 
 ***
 
@@ -13,7 +18,15 @@
 
    `export CUDA_VISIBLE_DEVICES=0,1`
 
-   For multiple gpus
+   For multiple gpus.
+   
+* You can create a run_command.sh file for best control:
+  ```
+  #!/bin/bash
+  export CUDA_VISIBLE_DEVICES=5 
+  export OMP_NUM_THREADS=16
+  python main.py
+  ```
 
 ***
 * To use Anaconda add the following line to ".bashrc" file in your /home/user_name directory  
