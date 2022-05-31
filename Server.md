@@ -22,7 +22,7 @@
 
    For multiple gpus.
    
-## You can create a run_command.sh file for best control:
+## You can create a run_command.sh file for easy control:
   ```
   #!/bin/bash
   export CUDA_VISIBLE_DEVICES=5 
