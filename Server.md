@@ -1,12 +1,14 @@
 ***
-* Init anaconda for anew user:
+## Init anaconda for anew user:
 
 `/opt/anaconda3/bin/conda init`
 
+* To use Anaconda add the following line to ".bashrc" file in your /home/user_name directory  
+` export PATH="/opt/anaconda3/bin:$PATH"`
 
 ***
 
-* Specify the GPU number:
+## Specify the GPU number:
 
    If you are assigned a GPU number, you can use: 
 
@@ -20,7 +22,7 @@
 
    For multiple gpus.
    
-* You can create a run_command.sh file for best control:
+## You can create a run_command.sh file for best control:
   ```
   #!/bin/bash
   export CUDA_VISIBLE_DEVICES=5 
@@ -29,14 +31,7 @@
   ```
 
 ***
-* To use Anaconda add the following line to ".bashrc" file in your /home/user_name directory  
-` export PATH="/opt/anaconda3/bin:$PATH"`
-
-***
-
-
-***
-* Running Jupyter Notebook on a remote server
+## Running Jupyter Notebook on a remote server
 (From [Notebook on a remote server](https://docs.anaconda.com/anaconda/user-guide/tasks/remote-jupyter-notebook/))
 
 Follow the following steps to use Jupyter Notebook launched from remote server.
@@ -68,5 +63,10 @@ The above command opens up a new SSH session in the terminal.
 
 3. Open a browser from your local machine and navigate to http://localhost:8080/, the Jupyter Notebook web interface. Replace 8080 with your port number used in step-1.
 ***
+
+## Mount server file system to your local machine
+* Use [sshfs](https://phoenixnap.com/kb/sshfs )
+
+
 
 
