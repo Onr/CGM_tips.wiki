@@ -24,7 +24,7 @@
 
 
 ## Specify the CPU number
-   `taskset -c 0,5 command_name`
+   `taskset -c 0,5 python main.py`
 
 
    
