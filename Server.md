@@ -22,7 +22,7 @@
 
    For multiple gpus.
    
-## You can create a run_command.sh file for easy control:
+## You can create a run_command.sh file for easy control (gpu num#5, and 16 THREADS):
   ```
   #!/bin/bash
   export CUDA_VISIBLE_DEVICES=5 
