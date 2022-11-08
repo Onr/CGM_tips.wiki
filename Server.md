@@ -1,5 +1,5 @@
 ***
-## Init anaconda for anew user:
+## Init anaconda for a new user
 
 `/opt/anaconda3/bin/conda init`
 
@@ -8,7 +8,7 @@
 
 ***
 
-## Specify the GPU number:
+## Specify the GPU number
 
    If you are assigned a GPU number, you can use: 
 
@@ -23,7 +23,7 @@
    For multiple gpus.
 
 
-## Specify the CPU number:
+## Specify the CPU number
    `taskset -c 0,5 command_name`
 
 
