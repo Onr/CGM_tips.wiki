@@ -21,6 +21,12 @@
    `export CUDA_VISIBLE_DEVICES=0,1`
 
    For multiple gpus.
+
+
+## Specify the CPU number:
+   `taskset -c 0,5 command_name`
+
+
    
 ## You can create a run_command.sh file for easy control (gpu num#5, and 16 THREADS):
   ```
