@@ -75,5 +75,5 @@ The above command opens up a new SSH session in the terminal.
 
 
 # Bugs
-#### Open files
+#### Too many open files
 There is a setting in the server that limits the number of simultaneous open files for all the users and for each individual user. If That limit is too low, it can be increased.
