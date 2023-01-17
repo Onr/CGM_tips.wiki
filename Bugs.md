@@ -12,3 +12,6 @@ To change the user limit to 4096
 ```
 ulimit -n 4096
 ```
+
+### Slow run time / too much ram is used ###
+You should limit the number of CPUs to a relatively small number, setting it too high or not setting it at all can results in significate slower runtime.
