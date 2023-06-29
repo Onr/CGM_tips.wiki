@@ -15,3 +15,10 @@ ulimit -n 4096
 
 ### Slow run time / too much ram is used ###
 You should limit the number of CPUs to a relatively small number, setting it too high or not setting it at all can results in significate slower runtime.
+
+### docker problem after restarting
+If an error occurs: Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock:
+run:
+```
+sudo chmod 666 /var/run/docker.sock
+```
